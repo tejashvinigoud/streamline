@@ -1,0 +1,24 @@
+Last login: Wed Feb 25 12:12:18 on ttys000
+mahigoud@Mahis-MacBook-Air ~ % ls
+Autodesk	Documents	Library		Music		Public
+Desktop		Downloads	Movies		Pictures
+mahigoud@Mahis-MacBook-Air ~ % cd Documents
+mahigoud@Mahis-MacBook-Air Documents % mkdir myprojects
+mkdir: myprojects: File exists
+mahigoud@Mahis-MacBook-Air Documents % touch Solution
+mahigoud@Mahis-MacBook-Air Documents % touch Solution
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
